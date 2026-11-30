@@ -1,0 +1,11 @@
+groups:
+  - id: test-group
+    title: {fr: Groupe fictif, en: Fictitious group}
+    families:
+      - title: {fr: Famille fictive, en: Fictitious family}
+        items:
+          - name: Outil Alpha
+            context: {fr: Contexte fictif d'usage., en: Fictitious usage context.}
+            projects: [alpha]
+          - name: {fr: Outil Beta, en: Tool Beta}
+            context: {fr: Autre contexte fictif., en: Another fictitious context.}

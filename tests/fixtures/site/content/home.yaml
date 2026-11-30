@@ -1,0 +1,8 @@
+title_line: {fr: Titre fictif de test, en: Fictitious test title}
+pitch: {fr: Texte fictif d'accroche pour les tests., en: Fictitious pitch text for tests.}
+seeking: {fr: Recherche fictive de test., en: Fictitious test search.}
+contact_intro: {fr: Introduction fictive du contact., en: Fictitious contact intro.}
+featured: [alpha]
+highlights:
+  - {fr: Point fort fictif un, en: Fictitious highlight one}
+  - Highlight partagé

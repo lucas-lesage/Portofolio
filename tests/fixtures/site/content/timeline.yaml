@@ -1,0 +1,10 @@
+entries:
+  - period: 2020-2021
+    title: {fr: Formation fictive, en: Fictitious education}
+    place: {fr: Lieu fictif, en: Fictitious place}
+    description: {fr: Description fictive., en: Fictitious description.}
+    kind: education
+  - period: 2022
+    title: {fr: Expérience fictive, en: Fictitious experience}
+    place: {fr: Entreprise fictive, en: Fictitious company}
+    kind: experience

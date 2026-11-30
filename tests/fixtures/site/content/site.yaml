@@ -1,0 +1,33 @@
+site_url: https://lucas-lesage.github.io
+base_url: /
+languages: [fr, en]
+default_language: fr
+copyright_year: 2026
+repository_url: https://github.com/lucas-lesage/lucas-lesage.github.io
+
+person:
+  name: Lucas Lesage
+  city: Dijon
+  email: lucas.lesage@agrosupdijon.fr
+  linkedin: https://www.linkedin.com/in/lucas-lesage-b87494255/
+  github: https://github.com/lucas-lesage
+
+cv:
+  enabled: false
+  files:
+    fr: files/cv-lucas-lesage-en.pdf
+    en: files/cv-lucas-lesage-en.pdf
+
+pages:
+  home: {fr: "", en: ""}
+  projects: {fr: projets, en: projects}
+  skills: {fr: competences, en: skills}
+  background: {fr: parcours, en: background}
+
+nav: [home, projects, skills, background, contact]
+
+ui:
+  fr:
+    site_title: Lucas Lesage, portfolio
+  en:
+    site_title: Lucas Lesage, portfolio
