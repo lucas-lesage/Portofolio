@@ -1,0 +1,88 @@
+# Compétences. Chaque texte existe en français (fr) et en anglais (en) ; un nom sans traduction vaut pour les deux langues.
+groups:
+  - id: analytical
+    title: {fr: Techniques analytiques, en: Analytical techniques}
+    families:
+      - title: {fr: Chromatographie, en: Chromatography}
+        items:
+          - name: HPLC-UV
+            context: {fr: "Stage, Lincoln University", en: "Internship, Lincoln University"}
+            projects: [lincoln-proteases]
+          - name: {fr: "HPLC-FLD (dérivatisation OPA/FMOC)", en: "HPLC-FLD (OPA/FMOC derivatisation)"}
+            context: {fr: "Stage, Lincoln University", en: "Internship, Lincoln University"}
+            projects: [lincoln-proteases]
+          - name: LC-MS, GC-MS, SPME
+            context: {fr: "Travaux pratiques", en: "Lab classes"}
+      - title: {fr: Spectroscopie, en: Spectroscopy}
+        items:
+          - name: FTIR
+            context: {fr: "Stage, Lincoln University ; travaux pratiques", en: "Internship, Lincoln University; lab classes"}
+            projects: [lincoln-proteases]
+          - name: {fr: Proche infrarouge, en: Near-infrared}
+            context: {fr: "Projet de recherche, Institut Agro Dijon", en: "Research project, Institut Agro Dijon"}
+            projects: [nir-flour-classification]
+          - name: {fr: SAA, en: AAS}
+            context: {fr: "Travaux pratiques ; projet crème de cassis (Ca, K, Mg)", en: "Lab classes; crème de cassis project (Ca, K, Mg)"}
+            projects: [cassis-precipitation]
+      - title: {fr: Dosages, en: Assays}
+        items:
+          - name: Folin-Ciocalteu, DPPH, FRAP
+            context: {fr: "Stage, Lincoln University", en: "Internship, Lincoln University"}
+            projects: [lincoln-proteases]
+          - name: {fr: "Acidité titrable, pH, sucres solubles totaux", en: "Titratable acidity, pH, total soluble sugars"}
+            context: {fr: "Stage, Lincoln University", en: "Internship, Lincoln University"}
+            projects: [lincoln-proteases]
+          - name: {fr: "Besoin en bentonite (test de chauffe)", en: "Bentonite requirement (heat test)"}
+            context: {fr: "Stage, Lincoln University", en: "Internship, Lincoln University"}
+            projects: [lincoln-proteases]
+      - title: {fr: Analyse sensorielle, en: Sensory analysis}
+        items:
+          - name: {fr: "Formation avancée en dégustation (2024)", en: "Advanced tasting training (2024)"}
+          - name: {fr: "Jury whiskies et vins au Concours Général Agricole (2025)", en: "Whisky and wine juror at the Concours Général Agricole (2025)"}
+  - id: data
+    title: {fr: Données et programmation, en: Data and programming}
+    families:
+      - title: {fr: Langages, en: Languages}
+        items:
+          - name: Python (TensorFlow, Matplotlib, Tkinter)
+            context: {fr: "Projets", en: "Projects"}
+            projects: [nir-flour-classification, reussite-python]
+          - name: R, Matlab, C
+          - name: LaTeX
+            context: {fr: "Projets", en: "Projects"}
+            projects: [latex-arithmetic, reussite-python]
+      - title: {fr: Logiciels, en: Software}
+        items:
+          - name: GraphPad Prism 11, Excel, Quasar (Orange), MetaboAnalyst
+            context: {fr: "Projets et stage", en: "Projects and internship"}
+      - title: {fr: Statistiques, en: Statistics}
+        items:
+          - name: {fr: "ANOVA, correction de Benjamini-Hochberg", en: "ANOVA, Benjamini-Hochberg correction"}
+            context: {fr: "Stage, Lincoln University", en: "Internship, Lincoln University"}
+            projects: [lincoln-proteases]
+  - id: languages
+    title: {fr: Langues, en: Languages}
+    families:
+      - title: ""
+        items:
+          - name: {fr: Français, en: French}
+          - name: {fr: Anglais, en: English}
+            context: {fr: "Master international ; six mois de stage en Nouvelle-Zélande", en: "International master's programme; six-month internship in New Zealand"}
+          - name: {fr: Espagnol, en: Spanish}
+            context: {fr: Niveau B1, en: B1 level}
+  - id: transferable
+    title: {fr: Compétences transverses, en: Transferable skills}
+    families:
+      - title: ""
+        items:
+          - name: {fr: Entrepreneuriat, en: Entrepreneurship}
+            context: {fr: "Les Entrep', avec le Réseau Entreprendre", en: "Les Entrep', with the Réseau Entreprendre"}
+            projects: [single-malt-entrep]
+          - name: {fr: Relation client, en: Customer relations}
+            context: {fr: "Accueil clientèle en banque, 2022-2025", en: "Bank front desk, 2022-2025"}
+          - name: {fr: Travail en équipe, en: Teamwork}
+            context: {fr: "Projet crème de cassis", en: "Crème de cassis project"}
+            projects: [cassis-precipitation]
+          - name: {fr: Présentations en anglais devant un jury, en: Presentations in English to a jury}
+            context: {fr: "Projet crème de cassis", en: "Crème de cassis project"}
+            projects: [cassis-precipitation]

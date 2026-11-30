@@ -1,0 +1,53 @@
+# Parcours, du plus récent au plus ancien. Chaque texte existe en français (fr) et en anglais (en).
+entries:
+  - period: 2026-2027
+    kind: education
+    title:
+      fr: "Master 2 « Microbiology and Physicochemistry for Food and Wine Processes », double diplôme international"
+      en: "Master 2 \"Microbiology and Physicochemistry for Food and Wine Processes\", international double degree"
+    place: Institut Agro Dijon
+    description: {fr: "Spécialité Physico-chemistry and Chemistry", en: "Physico-chemistry and Chemistry specialisation"}
+  - period: 2026-2027
+    kind: project
+    title: {fr: "Projet crème de cassis (en cours)", en: "Crème de cassis project (ongoing)"}
+    place: Institut Agro Dijon
+    description: {fr: "Problème de précipitation en bouteille, pour une entreprise", en: "Bottle precipitation problem, for a company"}
+  - period: {fr: Mars à août 2026, en: March to August 2026}
+    kind: experience
+    title: {fr: "Stage de recherche en chimie du vin", en: "Research internship in wine chemistry"}
+    place: {fr: "Lincoln University (Nouvelle-Zélande)", en: "Lincoln University (New Zealand)"}
+  - period: 2025-2026
+    kind: distinction
+    title: {fr: "Les Entrep', projet nominé dans 4 catégories", en: "Les Entrep', project shortlisted in 4 categories"}
+    place: Réseau Entreprendre
+  - period: "2025"
+    kind: project
+    title: {fr: "Production d'un single malt", en: "Single malt production"}
+    place: Institut Agro Dijon
+  - period: "2025"
+    kind: distinction
+    title: {fr: "Jury whiskies et vins", en: "Whisky and wine juror"}
+    place: Concours Général Agricole
+  - period: {fr: Depuis 2024, en: Since 2024}
+    kind: education
+    title: {fr: "Cycle ingénieur agroalimentaire, parcours formulation", en: "Food engineering degree, formulation track"}
+    place: Institut Agro Dijon
+  - period: "2024"
+    kind: education
+    title: {fr: "Formation avancée en dégustation", en: "Advanced tasting training"}
+  - period: 2023-2024
+    kind: project
+    title: {fr: "Projet de recherche NIR (2e année du cycle préparatoire intégré)", en: "NIR research project (2nd year of the integrated preparatory cycle)"}
+    place: Institut Agro Dijon
+  - period: 2022-2025
+    kind: experience
+    title: {fr: "Accueil clientèle", en: "Customer service advisor"}
+    place: Banque Populaire AURA, Commentry
+  - period: 2022-2024
+    kind: education
+    title: {fr: "DEUG Sciences, mention Sciences de la vie, cycle préparatoire intégré", en: "DEUG in Science (Life Sciences), integrated preparatory cycle"}
+    place: Institut Agro Dijon
+  - period: 2021-2022
+    kind: education
+    title: {fr: "L1 Mathématiques-Informatique", en: "First year of a BSc in Mathematics and Computer Science"}
+    place: Université Clermont Auvergne

@@ -299,3 +299,133 @@
 .project-body-after h2:first-child {
   margin-top: 0;
 }
+
+/* Compétences */
+.skills-group {
+  margin-top: var(--space-4);
+}
+
+.skills-family {
+  margin-top: var(--space-3);
+}
+
+.skills-family h3 {
+  margin-bottom: var(--space-1);
+  color: var(--color-accent-strong);
+}
+
+.skills-list {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-1);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.skills-list li {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  padding: 0.75rem var(--space-2);
+  border: 1px solid var(--color-border);
+  border-radius: 6px;
+  background: var(--color-surface);
+  overflow-wrap: anywhere;
+}
+
+.skill-context {
+  color: var(--color-muted);
+  font-size: 0.9375rem;
+}
+
+.skill-projects {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.375rem;
+  margin-top: 0.25rem;
+  font-size: 0.8125rem;
+}
+
+.skill-projects-label {
+  color: var(--color-muted);
+}
+
+.chip-link {
+  padding: 0.125rem 0.625rem;
+  border: 1px solid var(--color-border);
+  border-radius: 14px;
+  color: var(--color-accent);
+  text-decoration: none;
+}
+
+.chip-link:hover {
+  border-color: var(--color-accent);
+  color: var(--color-accent-strong);
+}
+
+@media (min-width: 48rem) {
+  .skills-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* Parcours */
+.timeline {
+  position: relative;
+  margin: var(--space-4) 0 0;
+  padding: 0 0 0 var(--space-3);
+  list-style: none;
+  border-left: 2px solid var(--color-border);
+}
+
+.timeline li {
+  position: relative;
+  padding-bottom: var(--space-3);
+}
+
+.timeline li::before {
+  content: "";
+  position: absolute;
+  top: 0.4rem;
+  left: calc(-1 * var(--space-3) - 7px);
+  width: 12px;
+  height: 12px;
+  border: 2px solid var(--color-accent);
+  border-radius: 50%;
+  background: var(--color-bg);
+}
+
+.timeline li:first-child::before {
+  background: var(--color-accent);
+}
+
+.timeline p {
+  margin: 0;
+}
+
+.timeline-meta {
+  color: var(--color-accent-strong);
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+.timeline-kind {
+  margin-left: 0.5rem;
+  color: var(--color-muted);
+  font-weight: 400;
+}
+
+.timeline h2 {
+  margin: 0.125rem 0 0.25rem;
+  font-size: 1.125rem;
+}
+
+.timeline-place {
+  color: var(--color-muted);
+}
+
+.timeline-description {
+  margin-top: 0.25rem;
+}

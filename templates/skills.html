@@ -2,23 +2,25 @@
 {% block main %}
 <h1>{{ ui.skills_heading }}</h1>
 {% for group in skills %}
-<section id="{{ group.id }}">
+<section class="skills-group" id="{{ group.id }}">
   <h2>{{ group.title }}</h2>
   {% for family in group.families %}
-  <h3>{{ family.title }}</h3>
-  <ul>
-    {% for item in family["items"] %}
-    <li>
-      <strong>{{ item.name }}</strong>
-      <span>{{ item.context }}</span>
-      {% if item.project_links %}
-      <span>{{ ui.skills_projects_label }}
-        {% for link in item.project_links %}<a href="{{ link.href }}">{{ link.title }}</a>{% if not loop.last %}, {% endif %}{% endfor %}
-      </span>
-      {% endif %}
-    </li>
-    {% endfor %}
-  </ul>
+  <div class="skills-family">
+    {% if family.title %}<h3>{{ family.title }}</h3>{% endif %}
+    <ul class="skills-list">
+      {% for item in family["items"] %}
+      <li>
+        <strong class="skill-name">{{ item.name }}</strong>
+        {% if item.context %}<span class="skill-context">{{ item.context }}</span>{% endif %}
+        {% if item.project_links %}
+        <span class="skill-projects"><span class="skill-projects-label">{{ ui.skills_projects_label }}</span>
+          {% for link in item.project_links %}<a class="chip-link" href="{{ link.href }}">{{ link.title }}</a>{% endfor %}
+        </span>
+        {% endif %}
+      </li>
+      {% endfor %}
+    </ul>
+  </div>
   {% endfor %}
 </section>
 {% endfor %}
