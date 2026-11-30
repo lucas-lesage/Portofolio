@@ -1,8 +1,13 @@
 """Shared test helpers."""
+import atexit
 import shutil
+import tempfile
+from dataclasses import replace
 from pathlib import Path
 
 import yaml
+
+from portfolio.build import SitePaths
 
 ROOT = Path(__file__).resolve().parent.parent
 FIXTURE = ROOT / "tests/fixtures/site"
@@ -45,3 +50,45 @@ def copy_projects_with(tmp_path: Path, filename: str, body: str | None = None, *
         "---\n" + yaml.safe_dump(meta, allow_unicode=True) + "---\n" + new_body, encoding="utf-8"
     )
     return dest
+
+
+_MERGED_STATIC: Path | None = None
+
+
+def _fixture_static() -> Path:
+    """Real static files plus the fixture-only files, merged once per test run."""
+    global _MERGED_STATIC
+    if _MERGED_STATIC is None:
+        merged = Path(tempfile.mkdtemp(prefix="fixture-static-"))
+        atexit.register(shutil.rmtree, merged, ignore_errors=True)
+        shutil.copytree(ROOT / "static", merged, dirs_exist_ok=True)
+        shutil.copytree(FIXTURE / "static", merged, dirs_exist_ok=True)
+        _MERGED_STATIC = merged
+    return _MERGED_STATIC
+
+
+def fixture_paths() -> SitePaths:
+    """Fixture content with the real templates and the real static files."""
+    return SitePaths(
+        content=FIXTURE / "content", templates=ROOT / "templates", static=_fixture_static()
+    )
+
+
+def fixture_paths_without(tmp_path: Path, names: list[str]) -> SitePaths:
+    """Fixture paths whose content is a copy in tmp_path lacking some files or folders."""
+    content = tmp_path / "content"
+    shutil.copytree(FIXTURE / "content", content)
+    for name in names:
+        target = content / name
+        shutil.rmtree(target) if target.is_dir() else target.unlink()
+    return replace(fixture_paths(), content=content)
+
+
+def fixture_paths_with_featured(tmp_path: Path, slugs: list[str]) -> SitePaths:
+    """Fixture paths whose home.yaml lists `slugs` as featured projects."""
+    paths = fixture_paths_without(tmp_path, [])
+    home = paths.content / "home.yaml"
+    data = yaml.safe_load(home.read_text(encoding="utf-8"))
+    data["featured"] = slugs
+    home.write_text(yaml.safe_dump(data, allow_unicode=True), encoding="utf-8")
+    return paths

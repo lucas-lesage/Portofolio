@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+{% block main %}
+<h1>{{ ui.background_heading }}</h1>
+{% if timeline %}
+<ol class="timeline">
+  {% for entry in timeline %}
+  <li class="timeline-{{ entry.kind }}">
+    <p><time>{{ entry.period }}</time>, {{ ui.get("kind_" ~ entry.kind, entry.kind) }}</p>
+    <h2>{{ entry.title }}</h2>
+    <p>{{ entry.place }}</p>
+    {% if entry.description %}<p>{{ entry.description }}</p>{% endif %}
+  </li>
+  {% endfor %}
+</ol>
+{% endif %}
+{% endblock %}

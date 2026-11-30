@@ -1,0 +1,11 @@
+<header class="site-header">
+  <a class="site-name" href="{{ home_href }}">{{ person.name }}</a>
+  <nav aria-label="{{ ui.nav_label }}">
+    <ul>
+      {% for item in nav %}
+      <li><a href="{{ item.href }}"{% if item.current %} aria-current="page"{% endif %}>{{ item.label }}</a></li>
+      {% endfor %}
+    </ul>
+  </nav>
+  <a class="lang-switch" data-lang-switch data-lang="{{ other_lang }}" hreflang="{{ other_lang }}" lang="{{ other_lang }}" href="{{ switch_href }}">{{ config.ui[other_lang].lang_name }}</a>
+</header>

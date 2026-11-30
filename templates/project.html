@@ -1,0 +1,30 @@
+{% extends "base.html" %}
+{% block main %}
+<article class="project">
+  <h1>{{ project.title }}</h1>
+  <p>{{ project.summary }}</p>
+  <dl>
+    <dt>{{ ui.project_year_label }}</dt>
+    <dd>{{ project.year }}</dd>
+    <dt>{{ ui.project_context_label }}</dt>
+    <dd>{{ project.context }}</dd>
+    {% if project.tags %}
+    <dt>{{ ui.project_tags_label }}</dt>
+    <dd>{{ project.tags | join(", ") }}</dd>
+    {% endif %}
+  </dl>
+  {% for figure in project.figures %}
+  {% include "partials/figure.html" %}
+  {% endfor %}
+  {{ project.body_html | safe }}
+  {% if project.links %}
+  <h2>{{ ui.project_links_label }}</h2>
+  <ul>
+    {% for link in project.links %}
+    <li><a href="{{ link.url }}">{{ link.label }}</a></li>
+    {% endfor %}
+  </ul>
+  {% endif %}
+  <p><a href="{{ projects_href }}">{{ ui.back_to_projects }}</a></p>
+</article>
+{% endblock %}

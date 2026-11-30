@@ -1,0 +1,46 @@
+{% extends "base.html" %}
+{% block main %}
+<section class="hero">
+  <h1>{{ person.name }}</h1>
+  {% if home.title_line %}<p>{{ home.title_line }}</p>{% endif %}
+  {% if home.pitch %}<p>{{ home.pitch }}</p>{% endif %}
+</section>
+{% if home.seeking %}
+<section>
+  <h2>{{ ui.seeking_heading }}</h2>
+  <p>{{ home.seeking }}</p>
+</section>
+{% endif %}
+{% if home.highlights %}
+<section>
+  <h2>{{ ui.highlights_heading }}</h2>
+  <ul>
+    {% for item in home.highlights %}
+    <li>{{ item }}</li>
+    {% endfor %}
+  </ul>
+</section>
+{% endif %}
+{% if featured %}
+<section>
+  <h2>{{ ui.featured_heading }}</h2>
+  {% set card_level = 3 %}
+  {% for project in featured %}
+  {% include "partials/project_card.html" %}
+  {% endfor %}
+  <p><a href="{{ projects_href }}">{{ ui.all_projects }}</a></p>
+</section>
+{% endif %}
+<section id="contact">
+  <h2>{{ ui.contact_heading }}</h2>
+  {% if home.contact_intro %}<p>{{ home.contact_intro }}</p>{% endif %}
+  <ul>
+    <li>{{ ui.email_label }}: <a href="mailto:{{ person.email }}">{{ person.email }}</a></li>
+    <li><a href="{{ person.linkedin }}">{{ ui.linkedin_label }}</a></li>
+    <li><a href="{{ person.github }}">{{ ui.github_label }}</a></li>
+  </ul>
+  {% if cv_href %}
+  <p><a class="button" href="{{ cv_href }}">{{ ui.cv_button }}</a></p>
+  {% endif %}
+</section>
+{% endblock %}

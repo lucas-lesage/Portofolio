@@ -1,0 +1,5 @@
+<ul class="language-links">
+  {% for code in config.languages %}
+  <li><a data-lang-switch data-lang="{{ code }}" hreflang="{{ code }}" lang="{{ code }}" href="{{ href(code ~ '/') }}">{{ config.ui[code].lang_name }}</a></li>
+  {% endfor %}
+</ul>
