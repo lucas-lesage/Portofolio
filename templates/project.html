@@ -23,14 +23,15 @@
     {% endif %}
   </header>
   <div class="project-body">
-    {{ project.body_html | safe }}
+    {{ body_before | safe }}
   </div>
-  {% if project.figures %}
-  <div class="project-figures">
-    {% for figure in project.figures %}
-    {% include "partials/figure.html" %}
-    {% endfor %}
+  {% if figures_inline %}
+  {% include "partials/figures.html" %}
+  <div class="project-body project-body-after">
+    {{ body_after | safe }}
   </div>
+  {% else %}
+  {% include "partials/figures.html" %}
   {% endif %}
   {% if project.links %}
   <section class="project-links">

@@ -47,6 +47,8 @@ Nous avons travaillé en binôme, en discutant et en améliorant les fonctions e
 
 Un programme complet, avec simulations de parties et graphiques du nombre de tas obtenus, présentés ci-dessous.
 
+<!-- figures -->
+
 ## Compétences mobilisées
 
 - Programmation Python

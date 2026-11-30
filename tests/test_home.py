@@ -46,3 +46,10 @@ def test_ui_identical_in_fixture():
     fix = yaml.safe_load(
         (ROOT / "tests/fixtures/site/content/site.yaml").read_text(encoding="utf-8"))["ui"]
     assert real == fix
+
+
+def test_featured_section_absent_when_empty(tmp_path):
+    build_site(fixture_paths_with_featured(tmp_path / "src", []), tmp_path / "out")
+    for lang, heading in (("fr", "Projets mis en avant"), ("en", "Featured projects")):
+        html = (tmp_path / f"out/{lang}/index.html").read_text()
+        assert heading not in html

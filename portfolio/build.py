@@ -7,7 +7,7 @@ from pathlib import Path
 from typing import Any
 
 from portfolio.config import SiteConfig, load_config
-from portfolio.content import Project, load_localized_yaml, load_projects
+from portfolio.content import FIGURES_MARKER, Project, load_localized_yaml, load_projects
 from portfolio.errors import ContentError
 from portfolio.render import make_environment, render_template
 from portfolio.urls import absolute_url, href, page_route, project_route, route_to_file
@@ -180,8 +180,10 @@ def build_site(paths: SitePaths, out_dir: Path, base_url: str | None = None) -> 
                           for code in langs}
             context = _common(config, lang, "project", route,
                               project_route(config, project.slug, other), alternates)
+            before, found, after = project.body_html.partition(FIGURES_MARKER)
             context.update(title=f"{project.title} | {ui['site_title']}", description=project.summary,
-                           project=project, project_href=project_href)
+                           project=project, project_href=project_href,
+                           body_before=before, body_after=after, figures_inline=bool(found))
             emit("project.html", route, context)
 
     bilingual = _common(config, config.default_language, "root", "", "", {})

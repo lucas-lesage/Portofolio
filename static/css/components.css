@@ -295,3 +295,7 @@
 .project-back {
   margin-top: var(--space-4);
 }
+
+.project-body-after h2:first-child {
+  margin-top: 0;
+}

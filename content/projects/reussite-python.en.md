@@ -47,6 +47,8 @@ We worked as a pair, discussing and improving the functions together. I designed
 
 A complete program, with game simulations and charts of the number of piles obtained, shown below.
 
+<!-- figures -->
+
 ## Skills used
 
 - Python programming

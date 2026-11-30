@@ -11,6 +11,8 @@ from portfolio.errors import ContentError
 
 SLUG_RE = re.compile(r"^[a-z0-9]+(-[a-z0-9]+)*$")
 PROJECT_FILE_RE = re.compile(r"^(?P<slug>.+)\.(?P<lang>[a-z]{2})\.md$")
+# Line placed in a project body to show the figures at that point (otherwise after the body).
+FIGURES_MARKER = "<!-- figures -->"
 REQUIRED_FIELDS = ("title", "summary", "year", "context", "order", "featured", "tags")
 
 

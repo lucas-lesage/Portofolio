@@ -1,0 +1,7 @@
+{% if project.figures %}
+<div class="project-figures">
+  {% for figure in project.figures %}
+  {% include "partials/figure.html" %}
+  {% endfor %}
+</div>
+{% endif %}

@@ -16,7 +16,7 @@ figures:
   caption: 'Besoin en bentonite nécessaire à la stabilisation protéique des vins de Sauvignon Blanc, déterminé par test de chauffe sur une gamme de doses croissantes de bentonite. Moyenne ± écart-type (n = 3). Des lettres différentes indiquent des moyennes significativement différentes (ANOVA à un facteur, correction de Benjamini-Hochberg, q < 0,05) ; la lettre A désigne la moyenne la plus élevée. Traitements 1 et 2 : enzyme commerciale de référence ; traitements 3 et 4 : préparation expérimentale.'
   rights: true
 - src: img/lincoln/fig4-pr-proteins.png
-  alt: Quatre diagrammes en barres des protéines de type thaumatine et des chitinases, en ppm équivalent thaumatine, dans le jus et dans le vin. Dans le vin, elles sont nulles ou très faibles pour les traitements 1 et 2, et plus élevées que dans le témoin pour les traitements 3 et 4.
+  alt: Quatre diagrammes en barres des protéines de type thaumatine et des chitinases, en ppm équivalent thaumatine, dans le jus et dans le vin.
   caption: 'Quantification des PR-protéines (protéines de type thaumatine et chitinases) du jus et du vin de Sauvignon Blanc, déterminée par HPLC-UV. Moyenne ± écart-type (n = 3). Des lettres différentes indiquent des moyennes significativement différentes (ANOVA à un facteur, correction de Benjamini-Hochberg, q < 0,05) ; la lettre A désigne la moyenne la plus élevée. Traitements 1 et 2 : enzyme commerciale de référence ; traitements 3 et 4 : préparation expérimentale.'
   rights: true
 - src: img/lincoln/fig5-amino-acids.png
@@ -59,9 +59,11 @@ J'ai conduit les expérimentations, interprété les résultats et rédigé le r
 
 Les données ne sont pas publiées ; une publication est prévue.
 
+<!-- figures -->
+
 ## Compétences mobilisées
 
 - Chimie analytique : HPLC-UV, HPLC-FLD, FTIR
-- Conception expérimentale et analyse statistique
+- Analyse statistique
 - Interprétation de résultats et rédaction scientifique
 - Travail en laboratoire de recherche à l'international

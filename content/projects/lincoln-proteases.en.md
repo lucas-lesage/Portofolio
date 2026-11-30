@@ -16,7 +16,7 @@ figures:
   caption: 'Bentonite requirement for protein stabilisation of the Sauvignon Blanc wines, determined by a heat test over a range of increasing bentonite doses. Mean ± standard deviation (n = 3). Different letters indicate significantly different means (one-way ANOVA, Benjamini-Hochberg correction, q < 0.05); letter A denotes the highest mean. Treatments 1 and 2: reference commercial enzyme; treatments 3 and 4: experimental preparation.'
   rights: true
 - src: img/lincoln/fig4-pr-proteins.png
-  alt: Four bar charts of thaumatin-like proteins and chitinases, in ppm thaumatin equivalent, in juice and in wine. In wine they are absent or very low for treatments 1 and 2, and higher than in the control for treatments 3 and 4.
+  alt: Four bar charts of thaumatin-like proteins and chitinases, in ppm thaumatin equivalent, in juice and in wine.
   caption: 'Quantification of PR-proteins (thaumatin-like proteins and chitinases) in Sauvignon Blanc juice and wine, determined by HPLC-UV. Mean ± standard deviation (n = 3). Different letters indicate significantly different means (one-way ANOVA, Benjamini-Hochberg correction, q < 0.05); letter A denotes the highest mean. Treatments 1 and 2: reference commercial enzyme; treatments 3 and 4: experimental preparation.'
   rights: true
 - src: img/lincoln/fig5-amino-acids.png
@@ -59,9 +59,11 @@ I carried out the experiments, interpreted the results and wrote the internship 
 
 The data are unpublished; a publication is planned.
 
+<!-- figures -->
+
 ## Skills used
 
 - Analytical chemistry: HPLC-UV, HPLC-FLD, FTIR
-- Experimental design and statistical analysis
+- Statistical analysis
 - Interpreting results and scientific writing
 - Working in an international research laboratory
