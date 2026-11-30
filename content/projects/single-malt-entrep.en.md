@@ -1,6 +1,6 @@
 ---
 title: Single malt production and entrepreneurial project
-summary: Mashing, fermentation and distillation of a single malt at Institut Agro Dijon, then presentation of the project at Entrep' 2025-2026, where it was nominated in 4 categories.
+summary: Mashing, fermentation and distillation of a single malt, then presentation of the project at Entrep' 2025-2026, where it was nominated in 4 categories.
 year: 2025-2026
 context: Entrepreneurial project · Institut Agro Dijon
 order: 4
@@ -13,7 +13,7 @@ tags:
 
 ## Context
 
-Project carried out at Institut Agro Dijon in 2025 and 2025-2026, presented at Entrep' 2025-2026, an entrepreneurial competition organised with the Réseau Entreprendre.
+Distillation in 2025; presentation of the project at Entrep' 2025-2026, an entrepreneurial competition organised with the Réseau Entreprendre.
 
 ## Objective
 
@@ -38,4 +38,4 @@ To produce a single malt and present the project in an entrepreneurial setting.
 
 - Running a mashing, fermentation and distillation process
 - Designing and modelling a product
-- Entrepreneurship: many skills developed
+- Entrepreneurship: presenting the project at an entrepreneurial competition

@@ -1,6 +1,6 @@
 ---
 title: Oenological proteases and protein haze in Sauvignon Blanc
-summary: 'Six-month research internship: testing, without any heat treatment, two aspergillopepsin I preparations as an alternative to bentonite for stabilising a New Zealand Sauvignon Blanc.'
+summary: Testing, without any heat treatment, two aspergillopepsin I preparations as an alternative to bentonite for stabilising a New Zealand Sauvignon Blanc.
 year: '2026'
 context: Research internship · Lincoln University (New Zealand)
 order: 1
@@ -33,7 +33,7 @@ Research internship from March to August 2026 at Lincoln University (New Zealand
 
 Protein haze in white wines comes from the thermal aggregation of grape pathogenesis-related proteins. It is currently prevented by bentonite fining, an effective but non-selective treatment that causes volume and quality losses.
 
-Oenological proteases are an alternative, but the literature systematically couples them with a heat treatment. I asked whether two aspergillopepsin I preparations could act on the must without any prior heat treatment, and so reduce the bentonite requirement.
+Oenological proteases are an alternative, but the literature systematically couples them with a heat treatment. The study assessed whether two aspergillopepsin I preparations could act on the must without any prior heat treatment, and so reduce the bentonite requirement.
 
 ## My contribution
 

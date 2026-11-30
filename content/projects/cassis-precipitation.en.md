@@ -1,6 +1,6 @@
 ---
 title: Precipitation in crème de cassis bottles
-summary: Ongoing group project, in a team of four, on a precipitation problem in crème de cassis bottles, for a company.
+summary: 'Precipitation problem in crème de cassis bottles: benchmark, state of the art and Ca, K and Mg assays by AAS.'
 year: 2026-2027
 context: Group project in a team of four, for a company
 order: 2
@@ -14,7 +14,7 @@ tags:
 
 ## Context
 
-Ongoing project, carried out in a team of four for a company that I do not name.
+Ongoing project, carried out in a team of four. I do not name the company.
 
 ## Objective
 

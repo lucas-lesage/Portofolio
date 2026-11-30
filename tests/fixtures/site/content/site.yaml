@@ -56,7 +56,7 @@ ui:
     projects_description: Les projets de Lucas Lesage, avec leur contexte et leurs résultats.
     projects_heading: Projets
     project_year_label: Année
-    project_context_label: Contexte
+    project_context_label: Cadre
     project_tags_label: Mots-clés
     project_links_label: Liens
     back_to_projects: Retour aux projets
@@ -109,7 +109,7 @@ ui:
     projects_description: Projects by Lucas Lesage, with their context and results.
     projects_heading: Projects
     project_year_label: Year
-    project_context_label: Context
+    project_context_label: Setting
     project_tags_label: Keywords
     project_links_label: Links
     back_to_projects: Back to projects

@@ -1,6 +1,6 @@
 ---
 title: Document LaTeX sur l'arithmétique
-summary: Document LaTeX en plusieurs fichiers sur l'arithmétique, rédigé en groupe de trois.
+summary: "Document LaTeX en plusieurs fichiers sur l'arithmétique : arithmétique de Peano, division euclidienne, PGCD et PPCM, décomposition en facteurs premiers."
 year: '2022'
 context: L1 · Université Clermont Auvergne
 order: 6
@@ -24,7 +24,7 @@ Rédiger en LaTeX un document sur l'arithmétique.
 
 ## Ma contribution
 
-Le document a été écrit en groupe de trois.
+J'ai co-rédigé le document, en groupe de trois.
 
 ## Méthodes et techniques
 

@@ -1,6 +1,6 @@
 ---
 title: Production d'un single malt et projet entrepreneurial
-summary: Brassage, fermentation et distillation d'un single malt à l'Institut Agro Dijon, puis présentation du projet aux Entrep' 2025-2026, où il a été nominé dans 4 catégories.
+summary: Brassage, fermentation et distillation d'un single malt, puis présentation du projet aux Entrep' 2025-2026, où il a été nominé dans 4 catégories.
 year: 2025-2026
 context: Projet entrepreneurial · Institut Agro Dijon
 order: 4
@@ -13,7 +13,7 @@ tags:
 
 ## Contexte
 
-Projet mené à l'Institut Agro Dijon en 2025 et 2025-2026, présenté aux Entrep' 2025-2026, un concours entrepreneurial organisé avec le Réseau Entreprendre.
+Distillation en 2025 ; présentation du projet aux Entrep' 2025-2026, un concours entrepreneurial organisé avec le Réseau Entreprendre.
 
 ## Objectif
 
@@ -38,4 +38,4 @@ Produire un single malt et présenter le projet dans un cadre entrepreneurial.
 
 - Conduite d'un procédé de brassage, de fermentation et de distillation
 - Conception et modélisation d'un produit
-- Entrepreneuriat : de nombreuses compétences développées
+- Entrepreneuriat : présentation du projet à un concours entrepreneurial

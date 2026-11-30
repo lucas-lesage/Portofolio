@@ -1,6 +1,6 @@
 ---
 title: Protéases œnologiques et casse protéique du Sauvignon Blanc
-summary: 'Stage de recherche de six mois : tester, sans traitement thermique, deux préparations d''aspergillopepsine I comme alternative à la bentonite pour stabiliser un Sauvignon Blanc de Nouvelle-Zélande.'
+summary: Test, sans traitement thermique, de deux préparations d'aspergillopepsine I comme alternative à la bentonite pour stabiliser un Sauvignon Blanc de Nouvelle-Zélande.
 year: '2026'
 context: Stage de recherche · Lincoln University (Nouvelle-Zélande)
 order: 1
@@ -33,7 +33,7 @@ Stage de recherche de mars à août 2026 à Lincoln University (Nouvelle-Zéland
 
 La casse protéique des vins blancs vient de l'agrégation thermique des protéines de pathogenèse du raisin. On la prévient aujourd'hui par collage à la bentonite, une méthode efficace mais non sélective, qui entraîne des pertes de volume et de qualité.
 
-Les protéases œnologiques sont une alternative, mais la littérature les associe systématiquement à un traitement thermique. Je me suis demandé si deux préparations d'aspergillopepsine I pouvaient agir sur le moût sans traitement thermique préalable, et réduire ainsi le besoin en bentonite.
+Les protéases œnologiques sont une alternative, mais la littérature les associe systématiquement à un traitement thermique. L'étude visait à déterminer si deux préparations d'aspergillopepsine I pouvaient agir sur le moût sans traitement thermique préalable, et réduire ainsi le besoin en bentonite.
 
 ## Ma contribution
 

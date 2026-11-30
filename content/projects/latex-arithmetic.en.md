@@ -1,6 +1,6 @@
 ---
 title: LaTeX document on arithmetic
-summary: Multi-file LaTeX document on arithmetic, written in a group of three.
+summary: 'Multi-file LaTeX document on arithmetic: Peano arithmetic, Euclidean division, GCD and LCM, prime factorisation.'
 year: '2022'
 context: First year · Université Clermont Auvergne
 order: 6
@@ -24,7 +24,7 @@ To write a LaTeX document on arithmetic.
 
 ## My contribution
 
-The document was written in a group of three.
+I co-wrote the document, in a group of three.
 
 ## Methods and techniques
 

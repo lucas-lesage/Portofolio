@@ -30,7 +30,7 @@ Spring 2022 project, in the first year of the Mathematics and Computer Science b
 
 ## Objective
 
-To program in Python the "réussite des alliances" (also called "la poussette"), a solitaire card game played with 32 or 52 cards: when a card is surrounded by cards of the same value or the same suit colour, it is moved onto its left neighbour.
+To program in Python the "réussite des alliances" (also called "la poussette"), a solitaire card game played with 32 or 52 cards: when a card is surrounded by cards of the same value or the same suit, it is moved onto its left neighbour.
 
 ## My contribution
 

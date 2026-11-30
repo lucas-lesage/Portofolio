@@ -45,11 +45,9 @@ groups:
       - title: {fr: Langages, en: Languages}
         items:
           - name: Python (TensorFlow, Matplotlib, Tkinter)
-            context: {fr: "Projets", en: "Projects"}
             projects: [nir-flour-classification, reussite-python]
           - name: R, Matlab, C
           - name: LaTeX
-            context: {fr: "Projets", en: "Projects"}
             projects: [latex-arithmetic, reussite-python]
       - title: {fr: Logiciels, en: Software}
         items:

@@ -1,6 +1,6 @@
 ---
 title: Précipitation dans des bouteilles de crème de cassis
-summary: Projet en cours, en groupe de quatre, sur un problème de précipitation dans des bouteilles de crème de cassis, pour une entreprise.
+summary: "Problème de précipitation dans des bouteilles de crème de cassis : benchmark, état de l'art et dosages de Ca, K et Mg par SAA."
 year: 2026-2027
 context: Projet en groupe de quatre, pour une entreprise
 order: 2
@@ -14,7 +14,7 @@ tags:
 
 ## Contexte
 
-Projet en cours, mené en groupe de quatre pour une entreprise, que je ne nomme pas.
+Projet en cours, mené en groupe de quatre. Je ne nomme pas l'entreprise.
 
 ## Objectif
 
