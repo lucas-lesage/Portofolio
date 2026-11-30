@@ -1,0 +1,41 @@
+# Contenu de la page d'accueil. Chaque texte existe en français (fr) et en anglais (en).
+title_line:
+  fr: Élève ingénieur en formulation · Double diplôme international en chimie analytique et physico-chimie
+  en: Engineering student in formulation · International double degree in analytical and physical chemistry
+
+pitch:
+  fr: >-
+    Ma très forte appétence pour la chimie analytique s'appuie sur un stage de recherche de six mois
+    sur des vins de Sauvignon Blanc à Lincoln University, en Nouvelle-Zélande, et sur un projet en cours
+    consacré à la précipitation dans des bouteilles de crème de cassis, avec des dosages du calcium, du potassium
+    et du magnésium par SAA. J'y associe la programmation, avec un réseau de neurones en Python qui
+    classe des farines à partir de leurs spectres proche infrarouge.
+  en: >-
+    My very strong appetite for analytical chemistry rests on a six-month research internship on
+    Sauvignon Blanc wines at Lincoln University in New Zealand, and on an ongoing project about
+    precipitation in crème de cassis bottles, with calcium, potassium and magnesium assays by AAS.
+    I combine it with programming, using a neural network in Python that classifies flours from
+    their near-infrared spectra.
+
+seeking:
+  fr: Je recherche un stage de fin d'études en R&D à partir du 15 mars 2027.
+  en: I am looking for a final-year R&D internship starting on 15 March 2027.
+
+contact_intro:
+  fr: Je suis joignable par courriel, sur LinkedIn ou sur GitHub.
+  en: You can reach me by email, on LinkedIn or on GitHub.
+
+# Slugs des projets mis en avant (rempli avec les projets réels à la tâche 6).
+featured: []
+
+highlights:
+  - fr: HPLC-UV et HPLC-FLD
+    en: HPLC-UV and HPLC-FLD
+  - fr: GC-MS et LC-MS
+    en: GC-MS and LC-MS
+  - fr: FTIR et proche infrarouge
+    en: FTIR and near-infrared
+  - fr: SAA
+    en: AAS
+  - fr: Python et TensorFlow
+    en: Python and TensorFlow

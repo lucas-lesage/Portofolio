@@ -12,7 +12,7 @@
       <strong>{{ item.name }}</strong>
       <span>{{ item.context }}</span>
       {% if item.project_links %}
-      <span>{{ ui.skills_projects_label }}:
+      <span>{{ ui.skills_projects_label }}
         {% for link in item.project_links %}<a href="{{ link.href }}">{{ link.title }}</a>{% if not loop.last %}, {% endif %}{% endfor %}
       </span>
       {% endif %}

@@ -92,3 +92,28 @@ def fixture_paths_with_featured(tmp_path: Path, slugs: list[str]) -> SitePaths:
     data["featured"] = slugs
     home.write_text(yaml.safe_dump(data, allow_unicode=True), encoding="utf-8")
     return paths
+
+
+import pytest  # noqa: E402
+
+from portfolio.build import build_site  # noqa: E402
+
+
+@pytest.fixture(scope="session")
+def built_real_site(tmp_path_factory) -> Path:
+    """The real repository built once into a temporary folder."""
+    out = tmp_path_factory.mktemp("real-site")
+    build_site(SitePaths.from_root(ROOT), out)
+    return out
+
+
+def iter_strings(value):
+    """Yield every string found in a nested structure of dicts and lists."""
+    if isinstance(value, str):
+        yield value
+    elif isinstance(value, dict):
+        for item in value.values():
+            yield from iter_strings(item)
+    elif isinstance(value, (list, tuple)):
+        for item in value:
+            yield from iter_strings(item)

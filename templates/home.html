@@ -2,19 +2,23 @@
 {% block main %}
 <section class="hero">
   <h1>{{ person.name }}</h1>
-  {% if home.title_line %}<p>{{ home.title_line }}</p>{% endif %}
-  {% if home.pitch %}<p>{{ home.pitch }}</p>{% endif %}
+  {% if home.title_line %}<p class="title-line">{{ home.title_line }}</p>{% endif %}
+  {% if home.pitch %}<p class="pitch">{{ home.pitch }}</p>{% endif %}
+  <p class="actions">
+    <a class="button button-primary" href="{{ projects_href }}">{{ ui.view_projects }}</a>
+    {% if cv_href %}<a class="button button-secondary" href="{{ cv_href }}">{{ ui.cv_button }}</a>{% endif %}
+  </p>
 </section>
 {% if home.seeking %}
-<section>
+<section class="section seeking">
   <h2>{{ ui.seeking_heading }}</h2>
   <p>{{ home.seeking }}</p>
 </section>
 {% endif %}
 {% if home.highlights %}
-<section>
+<section class="section">
   <h2>{{ ui.highlights_heading }}</h2>
-  <ul>
+  <ul class="chips">
     {% for item in home.highlights %}
     <li>{{ item }}</li>
     {% endfor %}
@@ -22,25 +26,32 @@
 </section>
 {% endif %}
 {% if featured %}
-<section>
+<section class="section">
   <h2>{{ ui.featured_heading }}</h2>
-  {% set card_level = 3 %}
-  {% for project in featured %}
-  {% include "partials/project_card.html" %}
-  {% endfor %}
-  <p><a href="{{ projects_href }}">{{ ui.all_projects }}</a></p>
+  <div class="card-grid">
+    {% set card_level = 3 %}
+    {% for project in featured %}
+    {% include "partials/project_card.html" %}
+    {% endfor %}
+  </div>
+  <p class="more"><a href="{{ projects_href }}">{{ ui.all_projects }}</a></p>
 </section>
 {% endif %}
-<section id="contact">
+<section class="section" id="contact">
   <h2>{{ ui.contact_heading }}</h2>
   {% if home.contact_intro %}<p>{{ home.contact_intro }}</p>{% endif %}
-  <ul>
-    <li>{{ ui.email_label }}: <a href="mailto:{{ person.email }}">{{ person.email }}</a></li>
-    <li><a href="{{ person.linkedin }}">{{ ui.linkedin_label }}</a></li>
-    <li><a href="{{ person.github }}">{{ ui.github_label }}</a></li>
-  </ul>
+  <dl class="contact-list">
+    <dt>{{ ui.email_label }}</dt>
+    <dd><a href="mailto:{{ person.email }}">{{ person.email }}</a></dd>
+    <dt>{{ ui.linkedin_label }}</dt>
+    <dd><a href="{{ person.linkedin }}">{{ person.linkedin | replace("https://www.", "") | trim("/") }}</a></dd>
+    <dt>{{ ui.github_label }}</dt>
+    <dd><a href="{{ person.github }}">{{ person.github | replace("https://", "") }}</a></dd>
+    <dt>{{ ui.city_label }}</dt>
+    <dd>{{ person.city }}</dd>
+  </dl>
   {% if cv_href %}
-  <p><a class="button" href="{{ cv_href }}">{{ ui.cv_button }}</a></p>
+  <p><a class="button button-secondary" href="{{ cv_href }}">{{ ui.cv_button }}</a></p>
   {% endif %}
 </section>
 {% endblock %}

@@ -1,4 +1,11 @@
 <footer class="site-footer">
-  <p>© {{ config.copyright_year }} {{ person.name }}</p>
-  <p><a href="{{ config.repository_url }}">{{ ui.footer_source }}</a></p>
+  <div class="container footer-inner">
+    <p>© {{ config.copyright_year }} {{ person.name }}. {{ ui.footer_rights }}</p>
+    <ul class="footer-links">
+      <li><a href="mailto:{{ person.email }}">{{ person.email }}</a></li>
+      <li><a href="{{ person.linkedin }}">{{ ui.linkedin_name }}</a></li>
+      <li><a href="{{ person.github }}">{{ ui.github_name }}</a></li>
+      <li><a href="{{ config.repository_url }}">{{ ui.footer_source }}</a></li>
+    </ul>
+  </div>
 </footer>

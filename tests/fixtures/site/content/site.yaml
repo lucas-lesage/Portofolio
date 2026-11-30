@@ -39,14 +39,18 @@ ui:
     nav_contact: Contact
     home_title: Lucas Lesage, portfolio
     home_description: Portfolio de Lucas Lesage, projets, compétences et parcours.
-    seeking_heading: Recherche
-    highlights_heading: En bref
+    seeking_heading: Objectif
+    highlights_heading: Techniques
     featured_heading: Projets mis en avant
     all_projects: Tous les projets
     contact_heading: Contact
-    email_label: Courriel
-    linkedin_label: LinkedIn
-    github_label: GitHub
+    email_label: "Courriel :"
+    linkedin_label: "LinkedIn :"
+    github_label: "GitHub :"
+    city_label: "Ville :"
+    linkedin_name: LinkedIn
+    github_name: GitHub
+    view_projects: Voir les projets
     cv_button: Télécharger le CV
     projects_title: Projets, Lucas Lesage
     projects_description: Les projets de Lucas Lesage, avec leur contexte et leurs résultats.
@@ -60,7 +64,7 @@ ui:
     skills_title: Compétences, Lucas Lesage
     skills_description: Les compétences de Lucas Lesage et les projets où elles ont servi.
     skills_heading: Compétences
-    skills_projects_label: Projets liés
+    skills_projects_label: "Projets liés :"
     background_title: Parcours, Lucas Lesage
     background_description: Formations et expériences de Lucas Lesage.
     background_heading: Parcours
@@ -69,6 +73,7 @@ ui:
     kind_project: Projet
     kind_distinction: Distinction
     footer_source: Code source du site
+    footer_rights: "Textes et images : tous droits réservés. Code du site sous licence MIT."
     root_title: Lucas Lesage, portfolio
     root_description: Portfolio bilingue de Lucas Lesage, en français et en anglais.
     root_prompt: Choisissez votre langue
@@ -87,14 +92,18 @@ ui:
     nav_contact: Contact
     home_title: Lucas Lesage, portfolio
     home_description: Portfolio of Lucas Lesage, with projects, skills and background.
-    seeking_heading: Looking for
-    highlights_heading: At a glance
+    seeking_heading: Goal
+    highlights_heading: Techniques
     featured_heading: Featured projects
     all_projects: All projects
     contact_heading: Contact
-    email_label: Email
-    linkedin_label: LinkedIn
-    github_label: GitHub
+    email_label: "Email:"
+    linkedin_label: "LinkedIn:"
+    github_label: "GitHub:"
+    city_label: "City:"
+    linkedin_name: LinkedIn
+    github_name: GitHub
+    view_projects: View projects
     cv_button: Download the CV
     projects_title: Projects, Lucas Lesage
     projects_description: Projects by Lucas Lesage, with their context and results.
@@ -108,7 +117,7 @@ ui:
     skills_title: Skills, Lucas Lesage
     skills_description: Skills of Lucas Lesage and the projects where they were used.
     skills_heading: Skills
-    skills_projects_label: Related projects
+    skills_projects_label: "Related projects:"
     background_title: Background, Lucas Lesage
     background_description: Education and experience of Lucas Lesage.
     background_heading: Background
@@ -117,6 +126,7 @@ ui:
     kind_project: Project
     kind_distinction: Distinction
     footer_source: Site source code
+    footer_rights: "Texts and images: all rights reserved. Site code under the MIT license."
     root_title: Lucas Lesage, portfolio
     root_description: Bilingual portfolio of Lucas Lesage, in French and English.
     root_prompt: Choose your language
