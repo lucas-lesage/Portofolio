@@ -1,7 +1,7 @@
 <article class="project-card">
   <h{{ card_level }}><a href="{{ project_href(project.slug) }}">{{ project.title }}</a></h{{ card_level }}>
-  <p>{{ project.summary }}</p>
-  <p>{{ project.year }}, {{ project.context }}</p>
+  <p class="project-meta"><span class="project-year">{{ project.year }}</span> <span>{{ project.context }}</span></p>
+  <p class="project-summary">{{ project.summary }}</p>
   {% if project.tags %}
   <ul class="tags">
     {% for tag in project.tags %}

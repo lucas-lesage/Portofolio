@@ -22,9 +22,9 @@ def test_real_texts_pass_typography():
         assert all(check_typography(s, lang) == [] for s in iter_strings(data[lang]))
 
 
-def test_real_home_hides_empty_featured_and_cv(built_real_site):
+def test_real_home_shows_featured_and_hides_cv(built_real_site):
     fr = (built_real_site / "fr/index.html").read_text()
-    assert "Projets mis en avant" not in fr
+    assert "Projets mis en avant" in fr
     assert "Télécharger le CV" not in fr
 
 

@@ -1,8 +1,10 @@
 {% extends "base.html" %}
 {% block main %}
 <h1>{{ ui.projects_heading }}</h1>
-{% set card_level = 2 %}
-{% for project in projects %}
-{% include "partials/project_card.html" %}
-{% endfor %}
+<div class="card-grid project-list">
+  {% set card_level = 2 %}
+  {% for project in projects %}
+  {% include "partials/project_card.html" %}
+  {% endfor %}
+</div>
 {% endblock %}

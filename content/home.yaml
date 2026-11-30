@@ -5,17 +5,9 @@ title_line:
 
 pitch:
   fr: >-
-    Ma très forte appétence pour la chimie analytique s'appuie sur un stage de recherche de six mois
-    sur des vins de Sauvignon Blanc à Lincoln University, en Nouvelle-Zélande, et sur un projet en cours
-    consacré à la précipitation dans des bouteilles de crème de cassis, avec des dosages du calcium, du potassium
-    et du magnésium par SAA. J'y associe la programmation, avec un réseau de neurones en Python qui
-    classe des farines à partir de leurs spectres proche infrarouge.
+    J'aime comprendre un produit de l'intérieur pour mieux le concevoir. La chimie analytique est mon point fort : je l'ai pratiquée en recherche sur le vin en Nouvelle-Zélande, et je l'applique aujourd'hui à un problème de précipitation dans une crème de cassis.
   en: >-
-    My very strong appetite for analytical chemistry rests on a six-month research internship on
-    Sauvignon Blanc wines at Lincoln University in New Zealand, and on an ongoing project about
-    precipitation in crème de cassis bottles, with calcium, potassium and magnesium assays by AAS.
-    I combine it with programming, using a neural network in Python that classifies flours from
-    their near-infrared spectra.
+    I like to understand a product from the inside in order to design it better. Analytical chemistry is my strength: I practised it in wine research in New Zealand, and I now apply it to a precipitation problem in a crème de cassis.
 
 seeking:
   fr: Je recherche un stage de fin d'études en R&D à partir du 15 mars 2027.
@@ -25,8 +17,8 @@ contact_intro:
   fr: Je suis joignable par courriel, sur LinkedIn ou sur GitHub.
   en: You can reach me by email, on LinkedIn or on GitHub.
 
-# Slugs des projets mis en avant (rempli avec les projets réels à la tâche 6).
-featured: []
+# Slugs des projets mis en avant.
+featured: [lincoln-proteases, cassis-precipitation, nir-flour-classification]
 
 highlights:
   - fr: HPLC-UV et HPLC-FLD

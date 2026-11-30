@@ -1,30 +1,47 @@
 {% extends "base.html" %}
 {% block main %}
 <article class="project">
-  <h1>{{ project.title }}</h1>
-  <p>{{ project.summary }}</p>
-  <dl>
-    <dt>{{ ui.project_year_label }}</dt>
-    <dd>{{ project.year }}</dd>
-    <dt>{{ ui.project_context_label }}</dt>
-    <dd>{{ project.context }}</dd>
+  <header class="project-header">
+    <h1>{{ project.title }}</h1>
+    <p class="project-lead">{{ project.summary }}</p>
+    <dl class="project-facts">
+      <div>
+        <dt>{{ ui.project_year_label }}</dt>
+        <dd>{{ project.year }}</dd>
+      </div>
+      <div>
+        <dt>{{ ui.project_context_label }}</dt>
+        <dd>{{ project.context }}</dd>
+      </div>
+    </dl>
     {% if project.tags %}
-    <dt>{{ ui.project_tags_label }}</dt>
-    <dd>{{ project.tags | join(", ") }}</dd>
+    <ul class="tags" aria-label="{{ ui.project_tags_label }}">
+      {% for tag in project.tags %}
+      <li>{{ tag }}</li>
+      {% endfor %}
+    </ul>
     {% endif %}
-  </dl>
-  {% for figure in project.figures %}
-  {% include "partials/figure.html" %}
-  {% endfor %}
-  {{ project.body_html | safe }}
-  {% if project.links %}
-  <h2>{{ ui.project_links_label }}</h2>
-  <ul>
-    {% for link in project.links %}
-    <li><a href="{{ link.url }}">{{ link.label }}</a></li>
+  </header>
+  <div class="project-body">
+    {{ project.body_html | safe }}
+  </div>
+  {% if project.figures %}
+  <div class="project-figures">
+    {% for figure in project.figures %}
+    {% include "partials/figure.html" %}
     {% endfor %}
-  </ul>
+  </div>
   {% endif %}
-  <p><a href="{{ projects_href }}">{{ ui.back_to_projects }}</a></p>
+  {% if project.links %}
+  <section class="project-links">
+    <h2>{{ ui.project_links_label }}</h2>
+    <ul>
+      {% for link in project.links %}
+      <li><a href="{{ link.url }}">{{ link.label }}</a></li>
+      {% endfor %}
+    </ul>
+  </section>
+  {% endif %}
+  <p class="project-back"><a href="{{ projects_href }}">{{ ui.back_to_projects }}</a></p>
 </article>
 {% endblock %}

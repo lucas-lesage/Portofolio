@@ -1,9 +1,9 @@
-<figure>
+<figure class="figure">
   <img src="{{ asset(figure.src) }}" alt="{{ figure.alt }}" loading="lazy">
   <figcaption>
     {{ figure.caption }}
     {% if figure.rights %}
-    <small>{{ ui.figure_rights }}</small>
+    <small class="figure-rights">{{ ui.figure_rights }}</small>
     {% endif %}
   </figcaption>
 </figure>

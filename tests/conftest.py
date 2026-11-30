@@ -126,3 +126,10 @@ def make_white_png(path: Path, size: tuple[int, int]) -> Path:
     path.parent.mkdir(parents=True, exist_ok=True)
     Image.new("RGB", size, "white").save(path)
     return path
+
+
+def all_project_text(projects_dir: Path) -> str:
+    """Concatenated text of every project file (front matter and body)."""
+    return "\n".join(
+        path.read_text(encoding="utf-8") for path in sorted(projects_dir.glob("*.md"))
+    )
