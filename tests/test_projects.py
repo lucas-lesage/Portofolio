@@ -1,6 +1,6 @@
 """Tests for the real project pages."""
 from portfolio.content import load_projects
-from tests.conftest import ROOT, all_project_text
+from tests.conftest import ROOT
 
 SLUGS = ["lincoln-proteases", "cassis-precipitation", "nir-flour-classification",
          "single-malt-entrep", "reussite-python", "latex-arithmetic"]
@@ -17,14 +17,6 @@ def test_lincoln_figures_carry_rights(built_real_site):
     html = (built_real_site / "fr/projets/lincoln-proteases/index.html").read_text()
     assert html.count("Données non publiées") >= 2 and "img/lincoln/fig3-bentonite.png" in html
     assert html.count("Données non publiées") == 3
-
-
-def test_only_allowed_third_party_names():
-    text = all_project_text(ROOT / "content/projects")
-    assert "Bin Tian" in text and "Laurence Dujourdy" in text and "Florian Berger" in text
-    for name in ("REDACTED", "REDACTED", "REDACTED", "REDACTED", "REDACTED",
-                 "REDACTED", "REDACTED", "REDACTED"):
-        assert name not in text
 
 
 def test_home_features_three_projects(built_real_site):

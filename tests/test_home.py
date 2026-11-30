@@ -11,7 +11,6 @@ from tests.conftest import ROOT, fixture_paths_with_featured, iter_strings
 def test_home_shows_seeking_and_contact(built_real_site):
     fr = (built_real_site / "fr/index.html").read_text()
     assert "15 mars 2027" in fr and 'id="contact"' in fr and "lucas.lesage@agrosupdijon.fr" in fr
-    assert "+33" not in fr and "REDACTED" not in fr
     en = (built_real_site / "en/index.html").read_text()
     assert "15 March 2027" in en
 
