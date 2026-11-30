@@ -2,10 +2,10 @@
 {% block main %}
 <h1>{{ ui.background_heading }}</h1>
 {% if timeline %}
-<ol class="timeline">
+<ol class="timeline" role="list">
   {% for entry in timeline %}
   <li class="timeline-{{ entry.kind }}">
-    <p class="timeline-meta"><time>{{ entry.period }}</time> <span class="timeline-kind">{{ ui["kind_" ~ entry.kind] }}</span></p>
+    <p class="timeline-meta"><span class="timeline-period">{{ entry.period }}</span> <span class="timeline-kind">{{ ui["kind_" ~ entry.kind] }}</span></p>
     <h2>{{ entry.title }}</h2>
     {% if entry.place is defined and entry.place %}<p class="timeline-place">{{ entry.place }}</p>{% endif %}
     {% if entry.description %}<p class="timeline-description">{{ entry.description }}</p>{% endif %}

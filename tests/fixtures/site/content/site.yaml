@@ -30,6 +30,7 @@ ui:
   fr:
     site_title: Lucas Lesage, portfolio
     lang_name: Français
+    og_locale: fr_FR
     skip_link: Aller au contenu
     nav_label: Navigation principale
     nav_home: Accueil
@@ -37,8 +38,8 @@ ui:
     nav_skills: Compétences
     nav_background: Parcours
     nav_contact: Contact
-    home_title: Lucas Lesage, portfolio
-    home_description: Portfolio de Lucas Lesage, projets, compétences et parcours.
+    home_title: Lucas Lesage, élève ingénieur en formulation
+    home_description: Élève ingénieur en formulation, double diplôme en chimie analytique et physico-chimie, à la recherche d'un stage de fin d'études en R&D à partir du 15 mars 2027.
     seeking_heading: Objectif
     highlights_heading: Techniques
     featured_heading: Projets mis en avant
@@ -83,6 +84,7 @@ ui:
   en:
     site_title: Lucas Lesage, portfolio
     lang_name: English
+    og_locale: en_US
     skip_link: Skip to content
     nav_label: Main navigation
     nav_home: Home
@@ -90,8 +92,8 @@ ui:
     nav_skills: Skills
     nav_background: Background
     nav_contact: Contact
-    home_title: Lucas Lesage, portfolio
-    home_description: Portfolio of Lucas Lesage, with projects, skills and background.
+    home_title: Lucas Lesage, engineering student in formulation
+    home_description: Engineering student in formulation, double degree in analytical and physical chemistry, looking for a final-year R&D internship starting on 15 March 2027.
     seeking_heading: Goal
     highlights_heading: Techniques
     featured_heading: Featured projects

@@ -1,5 +1,5 @@
 <figure class="figure">
-  <img src="{{ asset(figure.src) }}" alt="{{ figure.alt }}" loading="lazy">
+  <img src="{{ asset(figure.src) }}" alt="{{ figure.alt }}" width="{{ figure.width }}" height="{{ figure.height }}" loading="lazy">
   <figcaption>
     {{ figure.caption }}
     {% if figure.rights %}

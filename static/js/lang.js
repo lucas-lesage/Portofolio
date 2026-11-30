@@ -1,3 +1,10 @@
+/*
+ * Language preference. Stores the visitor's language ("fr" or "en") in localStorage when a
+ * language switch link is clicked. On the root page only (data-page="root"), redirects to the
+ * remembered language, else to the browser language (French if it starts with "fr", else
+ * English). Every other page is static and never redirects; without JavaScript the root
+ * page offers both language links.
+ */
 (function () {
   "use strict";
   var KEY = "lang";

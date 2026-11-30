@@ -1,11 +1,13 @@
 {% extends "base.html" %}
 {% block header %}{% endblock %}
 {% block main %}
+<h1>
+  {% for code in config.languages %}
+  <span class="bilingual-line" lang="{{ code }}">{{ config.ui[code].not_found_title }}</span>
+  {% endfor %}
+</h1>
 {% for code in config.languages %}
-<section lang="{{ code }}">
-  <h1>{{ config.ui[code].not_found_title }}</h1>
-  <p>{{ config.ui[code].not_found_text }}</p>
-</section>
+<p lang="{{ code }}">{{ config.ui[code].not_found_text }}</p>
 {% endfor %}
 {% include "partials/language_links.html" %}
 {% endblock %}

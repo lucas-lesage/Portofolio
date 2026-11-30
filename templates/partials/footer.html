@@ -1,11 +1,14 @@
 <footer class="site-footer">
   <div class="container footer-inner">
-    <p>© {{ config.copyright_year }} {{ person.name }}. {{ ui.footer_rights }}</p>
+    <p>© {{ config.copyright_year }} {{ person.name }}, {{ person.city }}.</p>
+    {% for code in footer_langs %}
+    <p lang="{{ code }}">{{ config.ui[code].footer_rights }}</p>
+    {% endfor %}
     <ul class="footer-links">
       <li><a href="mailto:{{ person.email }}">{{ person.email }}</a></li>
       <li><a href="{{ person.linkedin }}">{{ ui.linkedin_name }}</a></li>
       <li><a href="{{ person.github }}">{{ ui.github_name }}</a></li>
-      <li><a href="{{ config.repository_url }}">{{ ui.footer_source }}</a></li>
+      <li><a href="{{ config.repository_url }}">{% for code in footer_langs %}<span lang="{{ code }}">{{ config.ui[code].footer_source }}</span>{% if not loop.last %} / {% endif %}{% endfor %}</a></li>
     </ul>
   </div>
 </footer>

@@ -84,7 +84,7 @@
 .tags li {
   padding: 0.25rem 0.75rem;
   border: 1px solid var(--color-border);
-  border-radius: 999px;
+  border-radius: var(--radius-pill);
   background: var(--color-surface);
   color: var(--color-muted);
   font-size: 0.9375rem;
@@ -92,10 +92,13 @@
 }
 
 .project-card {
+  display: flex;
+  flex-direction: column;
   padding: var(--space-3);
   border: 1px solid var(--color-border);
   border-radius: var(--radius);
   background: var(--color-surface);
+  transition: border-color 0.15s;
 }
 
 .project-card h2,
@@ -137,7 +140,10 @@
 
 /* Liste et cartes de projets : une colonne, deux à partir de 48 rem, trois à partir de 64 rem. */
 .card-grid {
+  display: grid;
+  gap: var(--space-3);
   grid-template-columns: 1fr;
+  margin-bottom: var(--space-3);
 }
 
 @media (min-width: 48rem) {
@@ -150,12 +156,6 @@
 
 .project-list {
   margin-top: var(--space-3);
-}
-
-.project-card {
-  display: flex;
-  flex-direction: column;
-  transition: border-color 0.15s;
 }
 
 .project-card:hover,
@@ -329,7 +329,7 @@
   gap: 0.25rem;
   padding: 0.75rem var(--space-2);
   border: 1px solid var(--color-border);
-  border-radius: 6px;
+  border-radius: var(--radius);
   background: var(--color-surface);
   overflow-wrap: anywhere;
 }
@@ -355,7 +355,7 @@
 .chip-link {
   padding: 0.125rem 0.625rem;
   border: 1px solid var(--color-border);
-  border-radius: 14px;
+  border-radius: var(--radius-sm);
   color: var(--color-accent);
   text-decoration: none;
 }

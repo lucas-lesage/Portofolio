@@ -29,7 +29,7 @@
     "nav nav";
   align-items: center;
   column-gap: var(--space-2);
-  max-width: 72rem;
+  max-width: var(--container);
   margin: 0 auto;
   padding: 0.75rem var(--gutter) 0;
 }
@@ -65,17 +65,12 @@
 .site-header nav {
   grid-area: nav;
   min-width: 0;
-  overflow-x: auto;
-  scrollbar-width: none;
-}
-
-.site-header nav::-webkit-scrollbar {
-  display: none;
 }
 
 .site-header nav ul {
   display: flex;
-  gap: var(--space-3);
+  flex-wrap: wrap;
+  gap: 0 var(--space-3);
   margin: 0;
   padding: 0;
   list-style: none;
@@ -118,7 +113,9 @@
 }
 
 main {
-  max-width: 72rem;
+  flex: 1;
+  width: 100%;
+  max-width: var(--container);
   margin: 0 auto;
   padding: var(--space-4) var(--gutter) var(--space-5);
 }
@@ -140,7 +137,8 @@ main > p,
 }
 
 .container {
-  max-width: 72rem;
+  width: 100%;
+  max-width: var(--container);
   margin: 0 auto;
   padding: 0 var(--gutter);
 }
@@ -169,14 +167,20 @@ main > p,
   list-style: none;
 }
 
-.card-grid {
-  display: grid;
-  gap: var(--space-3);
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr));
-  margin-bottom: var(--space-3);
+@media (min-width: 48rem) {
+  main { padding-top: var(--space-5); }
 }
 
-@media (min-width: 48rem) {
-  :root { --gutter: 2rem; }
-  main { padding-top: var(--space-5); }
+/* Pages courtes (racine, 404) : titre bilingue et boutons de langue. */
+.bilingual-line {
+  display: block;
+}
+
+.language-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin: var(--space-3) 0 0;
+  padding: 0;
+  list-style: none;
 }

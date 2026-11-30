@@ -28,6 +28,8 @@ class Figure:
     alt: str
     caption: str
     rights: bool
+    width: int = 0  # pixel size of the image, filled in at build time
+    height: int = 0
 
 
 @dataclass(frozen=True)
@@ -86,7 +88,9 @@ def _resolve(value: Any, lang: str, languages: tuple[str, ...], where: str, path
     if _is_translated(value, languages):
         missing = [code for code in languages if code not in value]
         if missing:
-            raise ContentError(f"{where}: field '{path}' lacks translation(s): {', '.join(missing)}")
+            raise ContentError(
+                f"{where}: field '{path}' lacks translation(s): {', '.join(missing)}"
+            )
         return _resolve(value[lang], lang, languages, where, path)
     if isinstance(value, dict):
         return {k: _resolve(v, lang, languages, where, f"{path}.{k}" if path else str(k))
@@ -127,7 +131,9 @@ def _build_project(path: Path, slug: str, lang: str) -> Project:
         if field not in meta:
             raise ContentError(f"{name}: missing required field '{field}'")
     try:
-        links = tuple(Link(str(item["label"]), str(item["url"])) for item in meta.get("links") or [])
+        links = tuple(
+            Link(str(item["label"]), str(item["url"])) for item in meta.get("links") or []
+        )
         figures = tuple(
             Figure(str(f["src"]), str(f["alt"]), str(f["caption"]), bool(f["rights"]))
             for f in meta.get("figures") or []
@@ -177,7 +183,8 @@ def load_projects(projects_dir: Path, languages: tuple[str, ...]) -> dict[str, l
         match = PROJECT_FILE_RE.match(path.name)
         if not match or match["lang"] not in languages or not SLUG_RE.match(match["slug"]):
             raise ContentError(
-                f"{path.name}: expected '<slug>.<lang>.md' with slug [a-z0-9-] and lang in {languages}"
+                f"{path.name}: expected '<slug>.<lang>.md' with slug [a-z0-9-] "
+                f"and lang in {languages}"
             )
         found.setdefault(match["slug"], {})[match["lang"]] = path
     result: dict[str, list[Project]] = {lang: [] for lang in languages}

@@ -1,6 +1,7 @@
 """Tests for the real project pages."""
-from portfolio.content import load_projects
-from tests.conftest import ROOT
+from portfolio.build import build_site
+from portfolio.content import FIGURES_MARKER, load_projects
+from tests.conftest import ROOT, fixture_paths
 
 SLUGS = ["lincoln-proteases", "cassis-precipitation", "nir-flour-classification",
          "single-malt-entrep", "reussite-python", "latex-arithmetic"]
@@ -37,19 +38,17 @@ def test_project_pages_have_the_six_sections(built_real_site):
 
 
 def test_figures_come_with_the_results_before_skills(built_real_site):
-    from portfolio.content import FIGURES_MARKER
     for path, skills in (("fr/projets/lincoln-proteases", "Compétences mobilisées"),
                          ("en/projects/lincoln-proteases", "Skills used"),
-                         ("fr/projets/reussite-python", "Compétences mobilisées")):
+                         ("fr/projets/reussite-python", "Compétences mobilisées"),
+                         ("en/projects/reussite-python", "Skills used")):
         html = (built_real_site / path / "index.html").read_text()
         assert html.index("<figure") < html.index(f"<h2>{skills}</h2>")
         assert FIGURES_MARKER not in html and "figures -->" not in html
 
 
 def test_project_without_marker_renders_figures_after_body(tmp_path):
-    from portfolio.build import build_site
-    from tests.conftest import fixture_paths
     build_site(fixture_paths(), tmp_path)
     html = (tmp_path / "fr/projets/alpha/index.html").read_text()
     assert "<figure" in html and "figures -->" not in html
-    assert html.index("</h2>") < html.index("<figure") or "<h2>" not in html
+    assert html.index("point deux") < html.index("<figure")
