@@ -54,7 +54,6 @@ groups:
       - title: {fr: Logiciels, en: Software}
         items:
           - name: GraphPad Prism 11, Excel, Quasar (Orange), MetaboAnalyst
-            context: {fr: "Projets et stage", en: "Projects and internship"}
       - title: {fr: Statistiques, en: Statistics}
         items:
           - name: {fr: "ANOVA, correction de Benjamini-Hochberg", en: "ANOVA, Benjamini-Hochberg correction"}
