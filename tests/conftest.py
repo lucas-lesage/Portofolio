@@ -117,3 +117,12 @@ def iter_strings(value):
     elif isinstance(value, (list, tuple)):
         for item in value:
             yield from iter_strings(item)
+
+
+def make_white_png(path: Path, size: tuple[int, int]) -> Path:
+    """Write a plain white PNG of the given size and return its path."""
+    from PIL import Image
+
+    path.parent.mkdir(parents=True, exist_ok=True)
+    Image.new("RGB", size, "white").save(path)
+    return path
