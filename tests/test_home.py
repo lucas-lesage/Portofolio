@@ -36,7 +36,7 @@ def test_featured_section_renders_when_not_empty(tmp_path):
 def test_french_punctuation_uses_no_break_space():
     config = yaml.safe_load((ROOT / "content/site.yaml").read_text(encoding="utf-8"))
     for text in iter_strings(config["ui"]["fr"]):
-        assert not re.search(r"[^ \s][:;?!]", text.replace("https://", "")), text
+        assert check_typography(text, "fr") == [], text
         assert not re.search(r"«(?! )|(?<! )»", text), text
 
 

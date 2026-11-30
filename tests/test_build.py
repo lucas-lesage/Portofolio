@@ -1,5 +1,6 @@
 """Tests for the site generator and the site checker."""
 import re
+import shutil
 import subprocess
 import sys
 
@@ -144,9 +145,18 @@ def test_cli_builds_real_repository(tmp_path):
 
 
 def test_cli_reports_content_error(tmp_path):
-    run = subprocess.run([sys.executable, "build.py", "--out", str(ROOT / "content")], cwd=ROOT,
+    repo = tmp_path / "repo"  # a throwaway copy: the real repository must never be a target
+    repo.mkdir()
+    for name in ("build.py", "portfolio", "content", "templates", "static"):
+        source = ROOT / name
+        if source.is_dir():
+            shutil.copytree(source, repo / name, ignore=shutil.ignore_patterns("__pycache__"))
+        else:
+            shutil.copy(source, repo / name)
+    run = subprocess.run([sys.executable, "build.py", "--out", str(repo / "content")], cwd=repo,
                          capture_output=True, text=True)
     assert run.returncode == 1 and run.stderr.strip()
+    assert (repo / "content/site.yaml").exists()
 
 
 def test_site_paths_from_root():

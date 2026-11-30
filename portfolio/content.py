@@ -61,6 +61,8 @@ def check_typography(text: str, lang: str) -> list[str]:
             problems.append("decimal point between digits (use a comma in French)")
         if re.search(r"\d(?![\u00a0\u202f])\s*%", text):
             problems.append("'%' after a digit needs a no-break space (U+00A0)")
+        if re.search(r" [;:!?](?!//)", text):
+            problems.append("a normal space before ; : ! ? must be a no-break space (U+00A0)")
     elif lang == "en":
         if re.search(r"\b0,\d|\d,\d{1,2}\b", text):
             problems.append("decimal comma between digits (use a point in English)")
@@ -69,7 +71,7 @@ def check_typography(text: str, lang: str) -> list[str]:
     return problems
 
 
-def _raise_typography(where: str, text: str, lang: str) -> None:
+def require_typography(where: str, text: str, lang: str) -> None:
     problems = check_typography(text, lang)
     if problems:
         raise ContentError(f"{where} [{lang}]: {'; '.join(problems)}")
@@ -92,7 +94,7 @@ def _resolve(value: Any, lang: str, languages: tuple[str, ...], where: str, path
     if isinstance(value, list):
         return [_resolve(v, lang, languages, where, f"{path}[{i}]") for i, v in enumerate(value)]
     if isinstance(value, str):
-        _raise_typography(f"{where}: field '{path}'", value, lang)
+        require_typography(f"{where}: field '{path}'", value, lang)
     return value
 
 
@@ -132,11 +134,16 @@ def _build_project(path: Path, slug: str, lang: str) -> Project:
         )
     except (KeyError, TypeError) as exc:
         raise ContentError(f"{name}: invalid links/figures entry (missing {exc})") from exc
-    _raise_typography(f"{name}: field 'title'", str(meta["title"]), lang)
-    _raise_typography(f"{name}: field 'summary'", str(meta["summary"]), lang)
+    for field in ("title", "summary", "context"):
+        require_typography(f"{name}: field '{field}'", str(meta[field]), lang)
+    for tag in meta["tags"]:
+        require_typography(f"{name}: field 'tags'", str(tag), lang)
+    for link in links:
+        require_typography(f"{name}: link label", link.label, lang)
     for fig in figures:
-        _raise_typography(f"{name}: figure caption", fig.caption, lang)
-    _raise_typography(f"{name}: body", body, lang)
+        require_typography(f"{name}: figure alt", fig.alt, lang)
+        require_typography(f"{name}: figure caption", fig.caption, lang)
+    require_typography(f"{name}: body", body, lang)
     return Project(
         slug=slug, lang=lang, title=str(meta["title"]), summary=str(meta["summary"]),
         year=str(meta["year"]), context=str(meta["context"]), order=int(meta["order"]),

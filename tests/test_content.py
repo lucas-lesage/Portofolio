@@ -92,6 +92,10 @@ def test_bad_slug_is_reported(tmp_path):
     ("0,600 g/L", "fr", True), ("nearly 90%", "en", True), ("0,600 g/L", "en", False),
     ("12.5 %", "en", False), ("1,500 euros", "en", True), ("a \u2014 b", "fr", False),
     ("a \u2013 b", "en", False), (f"90{NB}%", "en", False),
+    ("Courriel :", "fr", False), (f"Courriel{NB}:", "fr", True), ("Quoi ?", "fr", False),
+    (f"Quoi{NB}?", "fr", True), ("Super !", "fr", False), ("a ; b", "fr", False),
+    ("a\u202f; b", "fr", True), ("voir https://exemple.org", "fr", True),
+    ("Email :", "en", True),
 ])
 def test_typography(text, lang, ok):
     assert (check_typography(text, lang) == []) is ok
@@ -106,3 +110,20 @@ def test_markdown_never_creates_dashes():
     html = render_markdown("## Titre\n\na -- b --- c\n\n- un\n- deux")
     assert "<h2" in html and "<li>" in html
     assert "\u2014" not in html and "\u2013" not in html
+
+
+@pytest.mark.parametrize("field, value", [
+    ("context", "Projet : cadre"), ("tags", ["Mot :"]), ("title", "Titre ?"),
+])
+def test_stricter_project_fields_are_checked(tmp_path, field, value):
+    with pytest.raises(ContentError, match=f"alpha.fr.md.*{field}"):
+        load_projects(copy_projects_with(tmp_path, "alpha.fr.md", **{field: value}), LANGS)
+
+
+def test_link_label_and_figure_alt_are_checked(tmp_path):
+    links = [{"label": "Code :", "url": "https://example.org/x"}]
+    with pytest.raises(ContentError, match="alpha.fr.md.*link label"):
+        load_projects(copy_projects_with(tmp_path, "alpha.fr.md", links=links), LANGS)
+    figures = [{"src": "img/x.png", "alt": "Vue ?", "caption": "Légende", "rights": False}]
+    with pytest.raises(ContentError, match="alpha.fr.md.*figure alt"):
+        load_projects(copy_projects_with(tmp_path / "b", "alpha.fr.md", figures=figures), LANGS)

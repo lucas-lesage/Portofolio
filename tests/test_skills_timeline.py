@@ -35,4 +35,4 @@ def test_texts_pass_typography_and_have_no_dashes():
         for lang in ("fr", "en"):
             for s in iter_strings(data[lang]):
                 assert check_typography(s, lang) == []
-                assert "—" not in s and "–" not in s
+                assert chr(0x2014) not in s and chr(0x2013) not in s

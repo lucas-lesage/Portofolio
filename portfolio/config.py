@@ -6,6 +6,7 @@ from pathlib import Path
 
 import yaml
 
+from portfolio.content import require_typography
 from portfolio.errors import ContentError
 
 _REQUIRED = (
@@ -66,6 +67,10 @@ def load_config(path: Path, base_url_override: str | None = None) -> SiteConfig:
             raise ContentError(
                 f"{path}: ui keys differ between languages: {', '.join(sorted(diff))}"
             )
+
+    for lang in languages:
+        for key, text in data["ui"][lang].items():
+            require_typography(f"{path.name}: field 'ui.{lang}.{key}'", str(text), lang)
 
     for lang in languages:
         if lang not in data["cv"].get("files", {}):
