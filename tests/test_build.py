@@ -152,3 +152,21 @@ def test_cli_reports_content_error(tmp_path):
 def test_site_paths_from_root():
     paths = SitePaths.from_root(ROOT)
     assert paths.content == ROOT / "content" and paths.static == ROOT / "static"
+
+
+def test_undefined_template_variable_fails(tmp_path):
+    from portfolio.config import load_config
+    from portfolio.render import make_environment, render_template
+    templates = tmp_path / "t"
+    write(templates / "x.html", "{{ missing }}")
+    env = make_environment(templates, load_config(FIXTURE / "content/site.yaml"))
+    with pytest.raises(ContentError, match='missing'):
+        render_template(env, "x.html", {})
+
+
+def test_unknown_timeline_kind_fails_build(tmp_path):
+    paths = fixture_paths_without(tmp_path, [])
+    write(paths.content / "timeline.yaml",
+          "entries:\n  - {period: '2020', title: T, place: P, kind: bogus}\n")
+    with pytest.raises(ContentError, match="kind_bogus"):
+        build_site(paths, tmp_path / "out")

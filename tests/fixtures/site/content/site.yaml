@@ -66,6 +66,8 @@ ui:
     background_heading: Parcours
     kind_education: Formation
     kind_experience: Expérience
+    kind_project: Projet
+    kind_distinction: Distinction
     footer_source: Code source du site
     root_title: Lucas Lesage, portfolio
     root_description: Portfolio bilingue de Lucas Lesage, en français et en anglais.
@@ -112,6 +114,8 @@ ui:
     background_heading: Background
     kind_education: Education
     kind_experience: Experience
+    kind_project: Project
+    kind_distinction: Distinction
     footer_source: Site source code
     root_title: Lucas Lesage, portfolio
     root_description: Bilingual portfolio of Lucas Lesage, in French and English.

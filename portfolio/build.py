@@ -50,6 +50,17 @@ def _load_mapping(path: Path, languages: tuple[str, ...]) -> dict[str, dict[str,
     return data
 
 
+HOME_DEFAULTS = {"title_line": "", "pitch": "", "seeking": "", "contact_intro": "", "highlights": []}
+
+
+def _normalise_home(home: dict) -> dict:
+    return {**HOME_DEFAULTS, **{k: v for k, v in home.items() if v is not None}}
+
+
+def _normalise_timeline(entries: list) -> list:
+    return [{"description": "", **entry} for entry in entries]
+
+
 def _ensure_outside_sources(paths: SitePaths, out_dir: Path) -> None:
     out = out_dir.resolve()
     for source in (paths.content, paths.templates, paths.static):
@@ -83,8 +94,11 @@ def _skills(groups: list, projects: list[Project], config: SiteConfig, lang: str
     """Skill groups with each item's `projects` slugs resolved to links."""
     by_slug = {p.slug: p for p in projects}
     for group in groups:
-        for family in group.get("families", []):
-            for item in family.get("items", []):
+        group.setdefault("families", [])
+        for family in group["families"]:
+            family.setdefault("items", [])
+            for item in family["items"]:
+                item.setdefault("context", "")
                 links = []
                 for slug in item.get("projects") or []:
                     if slug not in by_slug:
@@ -114,6 +128,7 @@ def _common(config: SiteConfig, lang: str, page_key: str, route: str,
         "config": config, "page_key": page_key, "route": route, "alternates": alternates,
         "canonical": absolute_url(config, route), "default_url": absolute_url(config, ""),
         "switch_href": href(config, twin_route), "nav": nav, "cv_href": cv_href,
+        "noindex": False,
         "home_href": href(config, page_route(config, "home", lang)),
         "projects_href": href(config, page_route(config, "projects", lang)),
     }
@@ -151,13 +166,13 @@ def build_site(paths: SitePaths, out_dir: Path, base_url: str | None = None) -> 
             context = _common(config, lang, key, route, page_route(config, key, other), alternates)
             context.update(title=ui[title_key], description=ui[desc_key], project_href=project_href)
             if key == "home":
-                context.update(home=home[lang], featured=_featured(home[lang], projects[lang]) if has_projects else [])
+                context.update(home=_normalise_home(home[lang]), featured=_featured(home[lang], projects[lang]) if has_projects else [])
             elif key == "projects":
                 context.update(projects=projects[lang])
             elif key == "skills":
                 context.update(skills=_skills(skills[lang].get("groups") or [], projects[lang], config, lang))
             else:
-                context.update(timeline=timeline[lang].get("entries") or [])
+                context.update(timeline=_normalise_timeline(timeline[lang].get("entries") or []))
             emit(template, route, context)
         for project in projects[lang]:
             route = project_route(config, project.slug, lang)

@@ -5,7 +5,7 @@
 <ol class="timeline">
   {% for entry in timeline %}
   <li class="timeline-{{ entry.kind }}">
-    <p><time>{{ entry.period }}</time>, {{ ui.get("kind_" ~ entry.kind, entry.kind) }}</p>
+    <p><time>{{ entry.period }}</time>, {{ ui["kind_" ~ entry.kind] }}</p>
     <h2>{{ entry.title }}</h2>
     <p>{{ entry.place }}</p>
     {% if entry.description %}<p>{{ entry.description }}</p>{% endif %}
